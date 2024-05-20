@@ -13,17 +13,27 @@ Ponto de Extensão | ---
 
 Fluxo Principal
 
-    1. O funcionário acessa a tela de cadastro de clientes.
-    2. O funcionário preenche o formulário de cadastro.
-    3. O funcionário clica no botão "Salvar"
-    4. O sistema valida as informações inseridas
-    5. O sistema salva as informações no banco de dados e exibe uma mensagem de sucesso
+    1. O funcionário acessa a tela de venda.
+    2. O funcionário seleciona o cliente da venda.
+    3. O funcionário seleciona o produto e a quantidade a ser vendido.
+    4. O sistema valida se as informações de cliente e produto estão válidas.
+    5. O sistema calcula o valor da venda e o exibi para o funcionário.
+    6. O funcionário confirma a venda.
+    7. O sistema registra a venda e atualiza a quantidade do produto no banco de dados.
 
 Fluxo Alternativo
 
-    4b. As informações inseridas estão incorretas
-    4b.1 O funcionário corrige as informações
+    2b. O cliente não está cadastrado no sistema
+    2b.1 O sistema não encontra o cliente e notifica o funcionário
+    2b.2 O funcionário pode optar por cadastrar o cliente
+
+    3b. O produto não está cadastrado no sistema
+    3b.1 O sistema não encontra o produto e notifica o funcionário
+    3b.2 O funcionário pode optar por cadastrar o produto
+
+    4b. A quantidade em estoque é insuficiente
+    4b.1 O sistema verifica que a quantidade informada é maior do que o estoque disponível e notifica o funcionário
     4b.2 Retorna ao passo 3
 
-    4c. O cliente já está cadastrado
-    4c.1 O sistema notifica que o cliente já está cadastrado
+    6b. Venda cancelada
+    6b.1 O funcionário cancela a venda que estava sendo criada

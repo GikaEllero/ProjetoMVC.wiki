@@ -1,8 +1,8 @@
 Tipo | Descrição
 --- | ---
 Identificador | UC003
-Ator | Funcionário
-Sumário | Processo pelo qual um funcionário cadastra um novo produto no sistema
+Ator | Operador
+Sumário | Processo pelo qual um operador cadastra um novo produto no sistema
 Complexidade | Baixa
 Pré-Condição | O funcionário deve estar autenticado no sistema
 Pós-Condição | O sistema deve armazenar os dados do produto no banco de dados

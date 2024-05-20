@@ -17,9 +17,10 @@ Fluxo Principal
     2. O funcionário seleciona o cliente da venda.
     3. O funcionário seleciona o produto e a quantidade a ser vendido.
     4. O sistema valida se as informações de cliente e produto estão válidas.
-    5. O sistema calcula o valor da venda e o exibi para o funcionário.
-    6. O funcionário confirma a venda.
-    7. O sistema registra a venda e atualiza a quantidade do produto no banco de dados.
+    5. O funcionário informa se a algum desconto no produto
+    6. O sistema calcula o valor da venda e o exibi para o funcionário.
+    7. O funcionário confirma a venda.
+    8. O sistema registra a venda e atualiza a quantidade do produto no banco de dados.
 
 Fluxo Alternativo
 
@@ -35,5 +36,5 @@ Fluxo Alternativo
     4b.1 O sistema verifica que a quantidade informada é maior do que o estoque disponível e notifica o funcionário
     4b.2 Retorna ao passo 3
 
-    6b. Venda cancelada
-    6b.1 O funcionário cancela a venda que estava sendo criada
+    7b. Venda cancelada
+    7b.1 O funcionário cancela a venda que estava sendo criada

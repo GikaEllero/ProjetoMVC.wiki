@@ -1,0 +1,1 @@
+O projeto sendo testado é um sistema que permite um operador de uma empresa gerenciar produtos e clientes, além de realizar operações de venda dos produtos.

@@ -1,10 +1,10 @@
 Tipo | Descrição
 --- | ---
 Identificador | UC004
-Ator | Funcionário
-Sumário | Processo pelo qual um funcionário gera relatórios de vendas, clientes e produtos no sistema
+Ator | Operador
+Sumário | Processo pelo qual um operador gera relatórios de vendas, clientes e produtos no sistema
 Complexidade | Média
-Pré-Condição | O funcionário deve estar autenticado no sistema
+Pré-Condição | O operador deve estar autenticado no sistema
 Pós-Condição | O relatório estar disponível para acesso
 Ponto de Inclusão | UC005 Autenticação
 Ponto de Extensão | ---
@@ -13,11 +13,11 @@ Ponto de Extensão | ---
 
 Fluxo Principal
 
-    1. O funcionário acessa a tela de emissão de relatórios.
-    2. O funcionário seleciona o tipo de relatório que deseja gerar.
-    3. O funcionário define os filtros a serem usados.
-    4. O funcionário clica no botão "Gerar Relatório".
-    5. O sistema gera o relatório e o exibe para o funcionário.
+    1. O operador acessa a tela de emissão de relatórios.
+    2. O operador seleciona o tipo de relatório que deseja gerar.
+    3. O operador define os filtros a serem usados.
+    4. O operador clica no botão "Gerar Relatório".
+    5. O sistema gera o relatório e o exibe para o operador.
 
 Fluxo Alternativo
 

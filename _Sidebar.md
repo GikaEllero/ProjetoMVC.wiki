@@ -28,4 +28,14 @@
 
 * [UC005 Autenticação](https://github.com/GikaEllero/ProjetoMVC/wiki/UC005-Autenticação)
 
-### Testes
+### Testes de Caso de Uso
+
+* [UC001](https://github.com/GikaEllero/ProjetoMVC/wiki/Teste-UC001)
+
+* [UC002](https://github.com/GikaEllero/ProjetoMVC/wiki/Teste-UC002)
+
+* [UC003](https://github.com/GikaEllero/ProjetoMVC/wiki/Teste-UC003)
+
+* [UC004](https://github.com/GikaEllero/ProjetoMVC/wiki/Teste-UC004)
+
+* [UC005](https://github.com/GikaEllero/ProjetoMVC/wiki/Teste-UC005)

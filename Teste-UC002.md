@@ -22,6 +22,6 @@ Pré-Condição | O operador deve estar autenticado e o cliente e o produto deve
 Procedimento | 1. Acessar a tela de venda <br> 2. Selecionar o cliente da venda <br> 3. Selecionar o produto e a quantidade a ser vendida <br> 4. Informar se há algum desconto no produto <br> 5. Confirmar a venda
 Resultado Esperado | Sistema deve notificar o operador que a quantidade inserida excede o estoque
 
-### Fluxo de Exceção 4
+### Fluxo de Exceção 2
 
 Não foi testado, pois ao cancelar a venda o operador não irá finalizar o processo.

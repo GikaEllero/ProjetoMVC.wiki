@@ -24,14 +24,6 @@ Fluxo Principal
 
 Fluxo Alternativo
 
-    2b. O cliente não está cadastrado no sistema
-    2b.1 O sistema não encontra o cliente e notifica o operador
-    2b.2 O operador pode optar por cadastrar o cliente
-
-    3b. O produto não está cadastrado no sistema
-    3b.1 O sistema não encontra o produto e notifica o operador
-    3b.2 O operador pode optar por cadastrar o produto
-
     4b. A quantidade em estoque é insuficiente
     4b.1 O sistema verifica que a quantidade informada é maior do que o estoque disponível e notifica o operador
     4b.2 Retorna ao passo 3

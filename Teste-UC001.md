@@ -10,7 +10,7 @@ Pré-Condição | Informações do cliente para entrada no sistema
 Procedimento | 1. Acessar tela de cadastro de cliente <br> 2. Preencher todas as informações necessárias corretamente <br> 3. Clicar no botão "Salvar"
 Resultado Esperado | Sistema deve ter registrado o cliente com informações corretas
 
-### Fluxo de Exceção
+### Fluxo de Exceção 1
 
 Tipo | Descrição
 --- | ---
@@ -21,6 +21,8 @@ Caso de Teste | Testar cadastro incorreto de um cliente
 Pré-Condição | Informações do cliente para entrada no sistema
 Procedimento | 1. Acessar tela de cadastro de cliente <br> 2. Preencher todas as informações necessárias incorretamente <br> 3. Clicar no botão "Salvar"
 Resultado Esperado | Sistema deve notificar que as informações estão incorretas e devem ser corrigidas
+
+### Fluxo de Exceção 2
 
 Tipo | Descrição
 --- | ---

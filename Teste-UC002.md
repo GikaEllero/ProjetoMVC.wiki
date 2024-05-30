@@ -25,3 +25,20 @@ Resultado Esperado | Sistema deve notificar o operador que a quantidade inserida
 ### Fluxo de Exceção 2
 
 Não foi testado, pois ao cancelar a venda o operador não irá finalizar o processo.
+
+***
+
+### Tabela de Cenários
+Cenário | - | -
+--- | --- | ---
+Cenário 1 | Fluxo Principal |
+Cenário 2 | Fluxo Principal | Fluxo de Exceção 1
+
+### Tabela de Decisão
+ID Cenário | 1 | 2
+--- | --- | ---
+Cliente | válido | válido
+Produto | válido | válido
+Quantidade | válido | inválido
+Desconto | válido | válido
+Pós-condição | venda efetuada | erro: informação incorreta
